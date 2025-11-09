@@ -1,0 +1,88 @@
+[ 2025-11-09 02:37:40,391 ] 85 distributed.http.proxy - INFO - To route to workers diagnostics web server please install jupyter-server-proxy: python -m pip install jupyter-server-proxy
+[ 2025-11-09 02:37:40,397 ] 1766 distributed.scheduler - INFO - State start
+[ 2025-11-09 02:37:40,401 ] 252 distributed.diskutils - INFO - Found stale lock file and directory 'C:\\Users\\divya\\AppData\\Local\\Temp\\dask-scratch-space\\scheduler-4ghj301_', purging
+[ 2025-11-09 02:37:40,402 ] 252 distributed.diskutils - INFO - Found stale lock file and directory 'C:\\Users\\divya\\AppData\\Local\\Temp\\dask-scratch-space\\scheduler-cxg8qa27', purging
+[ 2025-11-09 02:37:40,402 ] 252 distributed.diskutils - INFO - Found stale lock file and directory 'C:\\Users\\divya\\AppData\\Local\\Temp\\dask-scratch-space\\worker-0oz1vmb2', purging
+[ 2025-11-09 02:37:40,446 ] 252 distributed.diskutils - INFO - Found stale lock file and directory 'C:\\Users\\divya\\AppData\\Local\\Temp\\dask-scratch-space\\worker-j8wqt3if', purging
+[ 2025-11-09 02:37:40,449 ] 252 distributed.diskutils - INFO - Found stale lock file and directory 'C:\\Users\\divya\\AppData\\Local\\Temp\\dask-scratch-space\\worker-v05jg950', purging
+[ 2025-11-09 02:37:40,467 ] 4282 distributed.scheduler - INFO -   Scheduler at:     tcp://127.0.0.1:61030
+[ 2025-11-09 02:37:40,467 ] 4297 distributed.scheduler - INFO -   dashboard at:  http://127.0.0.1:8787/status
+[ 2025-11-09 02:37:40,467 ] 8182 distributed.scheduler - INFO - Registering Worker plugin shuffle
+[ 2025-11-09 02:37:40,531 ] 368 distributed.nanny - INFO -         Start Nanny at: 'tcp://127.0.0.1:61037'
+[ 2025-11-09 02:37:40,533 ] 368 distributed.nanny - INFO -         Start Nanny at: 'tcp://127.0.0.1:61033'
+[ 2025-11-09 02:37:40,535 ] 368 distributed.nanny - INFO -         Start Nanny at: 'tcp://127.0.0.1:61035'
+[ 2025-11-09 02:37:40,537 ] 368 distributed.nanny - INFO -         Start Nanny at: 'tcp://127.0.0.1:61039'
+[ 2025-11-09 02:37:41,963 ] 4635 distributed.scheduler - INFO - Register worker addr: tcp://127.0.0.1:61050 name: 3
+[ 2025-11-09 02:37:41,995 ] 6224 distributed.scheduler - INFO - Starting worker compute stream, tcp://127.0.0.1:61050
+[ 2025-11-09 02:37:41,996 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61052
+[ 2025-11-09 02:37:42,007 ] 4635 distributed.scheduler - INFO - Register worker addr: tcp://127.0.0.1:61053 name: 2
+[ 2025-11-09 02:37:42,008 ] 6224 distributed.scheduler - INFO - Starting worker compute stream, tcp://127.0.0.1:61053
+[ 2025-11-09 02:37:42,009 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61055
+[ 2025-11-09 02:37:42,052 ] 4635 distributed.scheduler - INFO - Register worker addr: tcp://127.0.0.1:61059 name: 0
+[ 2025-11-09 02:37:42,053 ] 6224 distributed.scheduler - INFO - Starting worker compute stream, tcp://127.0.0.1:61059
+[ 2025-11-09 02:37:42,053 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61061
+[ 2025-11-09 02:37:42,054 ] 4635 distributed.scheduler - INFO - Register worker addr: tcp://127.0.0.1:61056 name: 1
+[ 2025-11-09 02:37:42,054 ] 6224 distributed.scheduler - INFO - Starting worker compute stream, tcp://127.0.0.1:61056
+[ 2025-11-09 02:37:42,054 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61058
+[ 2025-11-09 02:37:42,132 ] 5959 distributed.scheduler - INFO - Receive client connection: Client-f70451d1-bce6-11f0-9f80-b48c9d1781ea
+[ 2025-11-09 02:37:42,132 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61062
+[ 2025-11-09 02:37:42,134 ] 6508 distributed.scheduler - INFO - Restarting workers and releasing all keys (stimulus_id='client-restart-1762636062.133311')
+[ 2025-11-09 02:37:42,134 ] 6585 distributed.scheduler - INFO - Restarting all workers (stimulus_id='client-restart-1762636062.133311'
+[ 2025-11-09 02:37:42,137 ] 858 distributed.nanny - INFO - Nanny asking worker to close. Reason: client-restart-1762636062.133311
+[ 2025-11-09 02:37:42,138 ] 858 distributed.nanny - INFO - Nanny asking worker to close. Reason: client-restart-1762636062.133311
+[ 2025-11-09 02:37:42,138 ] 858 distributed.nanny - INFO - Nanny asking worker to close. Reason: client-restart-1762636062.133311
+[ 2025-11-09 02:37:42,139 ] 858 distributed.nanny - INFO - Nanny asking worker to close. Reason: client-restart-1762636062.133311
+[ 2025-11-09 02:37:42,141 ] 908 distributed.core - INFO - Received 'close-stream' from tcp://127.0.0.1:61061; closing.
+[ 2025-11-09 02:37:42,141 ] 5445 distributed.scheduler - INFO - Remove worker addr: tcp://127.0.0.1:61059 name: 0 (stimulus_id='handle-worker-cleanup-1762636062.1411057')
+[ 2025-11-09 02:37:42,142 ] 908 distributed.core - INFO - Received 'close-stream' from tcp://127.0.0.1:61058; closing.
+[ 2025-11-09 02:37:42,143 ] 908 distributed.core - INFO - Received 'close-stream' from tcp://127.0.0.1:61052; closing.
+[ 2025-11-09 02:37:42,144 ] 5445 distributed.scheduler - INFO - Remove worker addr: tcp://127.0.0.1:61056 name: 1 (stimulus_id='handle-worker-cleanup-1762636062.144049')
+[ 2025-11-09 02:37:42,145 ] 5445 distributed.scheduler - INFO - Remove worker addr: tcp://127.0.0.1:61050 name: 3 (stimulus_id='handle-worker-cleanup-1762636062.1448445')
+[ 2025-11-09 02:37:42,145 ] 908 distributed.core - INFO - Received 'close-stream' from tcp://127.0.0.1:61055; closing.
+[ 2025-11-09 02:37:42,146 ] 122 distributed.batched - INFO - Batched Comm Closed <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:61030 remote=tcp://127.0.0.1:61058>
+Traceback (most recent call last):
+  File "d:\traumatizing place also known as college\sem 5\AIML\Climate_Visibility\.venv\Lib\site-packages\distributed\comm\tcp.py", line 298, in write
+    raise StreamClosedError()
+tornado.iostream.StreamClosedError: Stream is closed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "d:\traumatizing place also known as college\sem 5\AIML\Climate_Visibility\.venv\Lib\site-packages\distributed\batched.py", line 115, in _background_send
+    nbytes = yield coro
+             ^^^^^^^^^^
+  File "d:\traumatizing place also known as college\sem 5\AIML\Climate_Visibility\.venv\Lib\site-packages\tornado\gen.py", line 783, in run
+    value = future.result()
+            ^^^^^^^^^^^^^^^
+  File "d:\traumatizing place also known as college\sem 5\AIML\Climate_Visibility\.venv\Lib\site-packages\distributed\comm\tcp.py", line 308, in write
+    convert_stream_closed_error(self, e)
+  File "d:\traumatizing place also known as college\sem 5\AIML\Climate_Visibility\.venv\Lib\site-packages\distributed\comm\tcp.py", line 137, in convert_stream_closed_error
+    raise CommClosedError(f"in {obj}: {exc}") from exc
+distributed.comm.core.CommClosedError: in <TCP (closed) Scheduler connection to worker local=tcp://127.0.0.1:61030 remote=tcp://127.0.0.1:61058>: Stream is closed
+[ 2025-11-09 02:37:42,151 ] 5445 distributed.scheduler - INFO - Remove worker addr: tcp://127.0.0.1:61053 name: 2 (stimulus_id='handle-worker-cleanup-1762636062.151015')
+[ 2025-11-09 02:37:42,151 ] 5583 distributed.scheduler - INFO - Lost all workers
+[ 2025-11-09 02:37:42,326 ] 568 distributed.nanny - WARNING - Restarting worker
+[ 2025-11-09 02:37:42,331 ] 568 distributed.nanny - WARNING - Restarting worker
+[ 2025-11-09 02:37:42,333 ] 568 distributed.nanny - WARNING - Restarting worker
+[ 2025-11-09 02:37:42,337 ] 568 distributed.nanny - WARNING - Restarting worker
+[ 2025-11-09 02:37:43,940 ] 4635 distributed.scheduler - INFO - Register worker addr: tcp://127.0.0.1:61080 name: 1
+[ 2025-11-09 02:37:43,941 ] 6224 distributed.scheduler - INFO - Starting worker compute stream, tcp://127.0.0.1:61080
+[ 2025-11-09 02:37:43,941 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61082
+[ 2025-11-09 02:37:43,953 ] 4635 distributed.scheduler - INFO - Register worker addr: tcp://127.0.0.1:61083 name: 3
+[ 2025-11-09 02:37:43,954 ] 6224 distributed.scheduler - INFO - Starting worker compute stream, tcp://127.0.0.1:61083
+[ 2025-11-09 02:37:43,954 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61085
+[ 2025-11-09 02:37:43,964 ] 4635 distributed.scheduler - INFO - Register worker addr: tcp://127.0.0.1:61086 name: 0
+[ 2025-11-09 02:37:43,965 ] 6224 distributed.scheduler - INFO - Starting worker compute stream, tcp://127.0.0.1:61086
+[ 2025-11-09 02:37:43,965 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61088
+[ 2025-11-09 02:37:43,988 ] 4635 distributed.scheduler - INFO - Register worker addr: tcp://127.0.0.1:61089 name: 2
+[ 2025-11-09 02:37:43,989 ] 6224 distributed.scheduler - INFO - Starting worker compute stream, tcp://127.0.0.1:61089
+[ 2025-11-09 02:37:43,989 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61091
+[ 2025-11-09 02:37:44,064 ] 6691 distributed.scheduler - INFO - Workers restart finished (stimulus_id='client-restart-1762636062.133311'
+[ 2025-11-09 02:38:01,298 ] 5959 distributed.scheduler - INFO - Receive client connection: Client-worker-026081be-bce7-11f0-894c-b48c9d1781ea
+[ 2025-11-09 02:38:01,298 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61113
+[ 2025-11-09 02:38:01,378 ] 5959 distributed.scheduler - INFO - Receive client connection: Client-worker-0260b580-bce7-11f0-8108-b48c9d1781ea
+[ 2025-11-09 02:38:01,378 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61116
+[ 2025-11-09 02:38:01,382 ] 5959 distributed.scheduler - INFO - Receive client connection: Client-worker-02701d3a-bce7-11f0-91f4-b48c9d1781ea
+[ 2025-11-09 02:38:01,383 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61119
+[ 2025-11-09 02:38:01,421 ] 5959 distributed.scheduler - INFO - Receive client connection: Client-worker-02701d3a-bce7-11f0-bedc-b48c9d1781ea
+[ 2025-11-09 02:38:01,421 ] 883 distributed.core - INFO - Starting established connection to tcp://127.0.0.1:61122
